@@ -1,1 +1,1 @@
-![](RAFIKI/src/assets/logoR.png       )Welcome to the RAFIKI wiki!
+![](RAFIKI/src/assets/logoR.png)Welcome to the RAFIKI wiki!
